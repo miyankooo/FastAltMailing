@@ -4,15 +4,15 @@
 
 Pick any of your alts from an arrow next to the mail To: box, with your favorite already filled in.
 
-- **Lists** every alt that opened a mailbox
-- **Fills in** your starred alt on the Send Mail tab and after each send
-- **Adds and removes** names right in the list
+- Lists every alt that opened a mailbox
+- Fills in your starred alt on the Send Mail tab and after each send
+- Adds and removes names right in the list
 
 ## Why use it
 
-- **Zero setup.** Each alt joins the list the first time it opens a mailbox.
-- **Native look.** Blizzard's own arrow dropdown, star and remove buttons, nothing else on the mail window.
-- **No typing.** Your favorite is in the To: box before you start.
+- Zero setup. Each alt joins the list the first time it opens a mailbox.
+- Native look. Blizzard's own arrow dropdown, star and remove buttons, nothing else on the mail window.
+- No typing. Your favorite is in the To: box before you start.
 
 ## Features
 

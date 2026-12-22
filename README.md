@@ -1,5 +1,3 @@
-<img src="https://raw.githubusercontent.com/miyankooo/AltMailing/main/.github/icon.png" width="64" height="64" alt="">
-
 # Alt Mailing
 
 Pick any of your alts from an arrow next to the mail To: box, with your favorite already filled in.

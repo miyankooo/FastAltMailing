@@ -446,11 +446,6 @@ local function Setup()
 end
 
 EventUtil.ContinueOnAddOnLoaded(addonName, function()
-  -- Load the settings from before 2.0.0 once through the old folder, as the game keeps them per folder.
-  if FastAltMailingDB == nil and C_AddOns.DoesAddOnExist("AltMailing") then
-    C_AddOns.LoadAddOn("AltMailing")
-    FastAltMailingDB = AltMailingDB
-  end
   local firstRun = FastAltMailingDB == nil
   FastAltMailingDB = FastAltMailingDB or { alts = {} }
   db = FastAltMailingDB

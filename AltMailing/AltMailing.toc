@@ -1,9 +1,0 @@
-## Interface: 16001
-## Title: Fast Alt Mailing Settings Transfer
-## Notes: Brings your alts and favorite over from the addon's old name, once.
-## Author: miyanko
-## Version: @project-version@
-## Category: Mail
-## IconTexture: 413580
-## LoadOnDemand: 1
-## SavedVariables: AltMailingDB

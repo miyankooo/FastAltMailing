@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/miyankooo/FastAltMailing/compare/v2.0.0...v2.0.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* drop the settings helper folder, so your alt list starts fresh; open a mailbox once on each alt ([83a43cf](https://github.com/miyankooo/FastAltMailing/commit/83a43cf6dfc861c08c2333c12addde5b5d18e597))
+
 ## [2.0.0](https://github.com/miyankooo/FastAltMailing/compare/v1.1.0...v2.0.0) (2026-12-22)
 
 

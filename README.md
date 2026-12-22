@@ -1,4 +1,4 @@
-# Alt Mailing
+# Fast Alt Mailing
 
 Mail your alts and bank alt in one click, with your favorite already filled in.
 
@@ -32,4 +32,4 @@ Mail your alts and bank alt in one click, with your favorite already filled in.
 - Tab and the arrow keys move through suggestions, Enter picks one and Escape closes them
 - The character you are on never shows in its own list
 - A removed alt comes back the next time it opens a mailbox
-- `/am help` lists the commands
+- `/fam help` lists the commands

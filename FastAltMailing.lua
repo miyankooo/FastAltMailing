@@ -1,4 +1,4 @@
--- Alt Mailing: Blizzard's arrow dropdown next to the mail To: box lists your alts. A character joins the list
+-- Fast Alt Mailing: Blizzard's arrow dropdown next to the mail To: box lists your alts. A character joins the list
 -- when it opens a mailbox, and the starred one fills To: whenever the Send Mail tab shows it empty. Typing in To:
 -- suggests the names on the list first, then Blizzard's own matches, and fills in the best one.
 
@@ -27,7 +27,7 @@ end
 
 local function PrintWelcome()
   Print("Adds an arrow next to the mail To: box that lists your alts. Open a mailbox once on each alt to add it. "
-    .. "Type /am help for the commands.")
+    .. "Type /fam help for the commands.")
 end
 
 -- The list: full Forever names ("Main Secondary") as keys, the class file for recorded alts, true for names
@@ -232,13 +232,13 @@ local function SetupSuggestions()
   local box = SendMailNameEditBox
   AutoCompleteEditBox_SetAutoCompleteSource(box, nil)
 
-  suggestions = CreateFrame("Frame", "AltMailingSuggestions", box, "TooltipBackdropTemplate")
+  suggestions = CreateFrame("Frame", "FastAltMailingSuggestions", box, "TooltipBackdropTemplate")
   suggestions:SetFrameStrata("TOOLTIP")
   suggestions:EnableMouse(true)
   suggestions:Hide()
   suggestions.rows = {}
   for i = 1, SUGGESTION.ROWS do
-    local row = CreateFrame("Button", "AltMailingSuggestionsButton" .. i, suggestions, "AutoCompleteButtonTemplate")
+    local row = CreateFrame("Button", "FastAltMailingSuggestionsButton" .. i, suggestions, "AutoCompleteButtonTemplate")
     row:SetHeight(SUGGESTION.ROW)
     local top = -(SUGGESTION.TOP + (i - 1) * SUGGESTION.ROW)
     row:SetPoint("TOPLEFT", 0, top)
@@ -446,24 +446,29 @@ local function Setup()
 end
 
 EventUtil.ContinueOnAddOnLoaded(addonName, function()
-  local firstRun = AltMailingDB == nil
-  AltMailingDB = AltMailingDB or { alts = {} }
-  db = AltMailingDB
+  -- Load the settings from before 2.0.0 once through the old folder, as the game keeps them per folder.
+  if FastAltMailingDB == nil and C_AddOns.DoesAddOnExist("AltMailing") then
+    C_AddOns.LoadAddOn("AltMailing")
+    FastAltMailingDB = AltMailingDB
+  end
+  local firstRun = FastAltMailingDB == nil
+  FastAltMailingDB = FastAltMailingDB or { alts = {} }
+  db = FastAltMailingDB
   EventUtil.ContinueOnAddOnLoaded("Blizzard_MailFrame", Setup)
   if firstRun then EventUtil.ContinueOnPlayerLogin(PrintWelcome) end
 end)
 
-SLASH_ALTMAILING1, SLASH_ALTMAILING2 = "/altmailing", "/am"
-SlashCmdList.ALTMAILING = function(message)
+SLASH_FASTALTMAILING1, SLASH_FASTALTMAILING2 = "/fastaltmailing", "/fam"
+SlashCmdList.FASTALTMAILING = function(message)
   local command = strtrim(message):lower()
   if command == "" or command == "help" or command == "?" then
     Print("Open the Send Mail tab and click the arrow next to To: to pick an alt. "
-      .. "Type /am intro to see the welcome line and the tip again, or /am help for this list.")
+      .. "Type /fam intro to see the welcome line and the tip again, or /fam help for this list.")
   elseif command == "intro" then
     PrintWelcome()
     db.tipSeen = nil
     if ShowTip and dropdown:IsVisible() then ShowTip() end
   else
-    Print("Unknown command. Type /am help for the list.")
+    Print("Unknown command. Type /fam help for the list.")
   end
 end

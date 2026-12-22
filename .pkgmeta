@@ -1,4 +1,8 @@
-package-as: AltMailing
+package-as: FastAltMailing
+
+# The helper that carries over the settings saved under the addon's old name ships as its own folder beside the addon
+move-folders:
+  FastAltMailing/AltMailing: AltMailing
 
 manual-changelog:
   filename: CHANGELOG.md

@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.0](https://github.com/miyankooo/FastAltMailing/compare/v1.1.0...v2.0.0) (2026-12-22)
+
+
+### ⚠ BREAKING CHANGES
+
+* the addon's folder is now FastAltMailing, and /fam and /fastaltmailing replace the old slash commands. Your alts and favorite carry over. Restart the game after the update.
+
+### Features
+
+* Alt Mailing is now Fast Alt Mailing ([d3ffea8](https://github.com/miyankooo/FastAltMailing/commit/d3ffea8636c2afe6f4d88f830625f86f0d3f51d3))
+
 ## [1.1.0](https://github.com/miyankooo/FastAltMailing/compare/v1.0.2...v1.1.0) (2026-12-06)
 
 

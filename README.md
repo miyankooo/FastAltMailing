@@ -1,24 +1,23 @@
 # Alt Mailing
 
-Pick any of your alts from an arrow next to the mail To: box, with your favorite already filled in.
+Mail your alts and bank alt in one click, with your favorite already filled in.
 
-- Lists every alt that opened a mailbox
+- Lists your alts in an arrow dropdown next to the mail To: box
 - Fills in your starred alt on the Send Mail tab and after each send
-- Adds and removes names right in the list
+- Suggests your saved names as you type
 
 ## Why use it
 
-- Zero setup. Each alt joins the list the first time it opens a mailbox.
-- Native look. Blizzard's own arrow dropdown, star and remove buttons, nothing else on the mail window.
-- No typing. Your favorite is in the To: box before you start.
+- No more typing names. Your favorite is in the To: box before you start.
+- Nothing to set up. Each alt joins the list the first time it opens a mailbox.
+- Looks like Blizzard built it. A native dropdown, star and remove button.
 
 ## Features
 
-- Alts in class colours, A to Z, with the one in To: ticked
-- Click an alt's star to make it your favorite, click it again to clear it
-- Hover an alt and click its X to take it off the list
-- Type any name into To: and pick Add in the list to keep it
-- Typing in To: suggests the names on your list first, then Blizzard's usual matches, and fills in the best one
+- Alts in class colors, sorted A to Z
+- Star an alt to make it your favorite, or click the star again to clear it
+- Add any name you type to the list, such as a friend or guild bank
+- Hover a name and click its X to remove it
 - Replies keep the sender's name
 
 ## Quick start
@@ -26,14 +25,11 @@ Pick any of your alts from an arrow next to the mail To: box, with your favorite
 1. Open a mailbox once on each alt
 2. On the Send Mail tab, click the arrow next to To: and pick an alt
 3. Click an alt's star to have it filled in every time
-
-## Commands
-
-`/am`, `/am intro` and `/am help`
+4. To save another name, type it into To: and pick Add in the list
 
 ## Good to know
 
-- Suggestions match the start of a name or a surname, and keep the keys of Blizzard's own list: Tab and the arrows walk them, Enter or a click picks one, Escape closes them
-- A name you type that matches nothing stays as you typed it
+- Tab and the arrow keys move through suggestions, Enter picks one and Escape closes them
 - The character you are on never shows in its own list
 - A removed alt comes back the next time it opens a mailbox
+- `/am help` lists the commands
